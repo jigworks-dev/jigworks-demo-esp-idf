@@ -46,3 +46,5 @@ events:
     branches: [main]
     run: [smoke, unit]
   manual: {}
+  nightly:
+    cron: "0 2 * * *"   # every test, 2:00 in the coordinator's time zone
